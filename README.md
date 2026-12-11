@@ -12,6 +12,7 @@ A suite of fast, zero-bloat Rust CLI utilities and an interactive Web Audio sequ
 | [benchdiff](benchdiff/README.md) | Rust (`serde`, `serde_json`) | Shell command benchmarker & statistical A/B regression comparator (Welch's t-test, `--markdown`, `--json`) | `cargo test` (7/7) + `--release` |
 | [bountyfind](bountyfind/README.md) | Rust (`serde`, `serde_json`, `curl`) | Live CLI scanner for open paid GitHub bounties and HackerNews contract opportunities | `cargo test` (6/6) + `--release` |
 | [httpcheck](httpcheck/README.md) | Rust (`serde`, `serde_json`, `curl`) | HTTP/API health-checker with status, JSON-path, body, and latency SLA assertions for CI | `cargo test` (7/7) + `--release` |
+| [schemaprobe](schemaprobe/README.md) | Rust (`serde`, `serde_json`) | Infer merged TypeScript interfaces & Rust `serde` structs from JSON/JSONL samples | `cargo test` (4/4) + `--release` |
 | [polyrhythm](polyrhythm/package.json) | React 19 + TypeScript + Vite + Tailwind CSS v4 + Web Audio API | Euclidean polyrhythmic sequencer (`E(k, n)`) with 6 synthesized voices and concentric SVG visualizer ([Live Demo](https://vanostrey.github.io/dev-toolkit/)) | `npm test` (5/5) + `npm run build` |
 
 ## Quick Verification

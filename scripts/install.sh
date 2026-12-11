@@ -3,7 +3,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PREFIX="${PREFIX:-$HOME/.local/bin}"
-TOOLS=(loglens envlint doccheck benchdiff bountyfind httpcheck)
+TOOLS=(loglens envlint doccheck benchdiff bountyfind httpcheck schemaprobe)
 
 mkdir -p "$PREFIX"
 

@@ -3,7 +3,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-RUST_TOOLS=(loglens envlint doccheck benchdiff bountyfind httpcheck)
+RUST_TOOLS=(loglens envlint doccheck benchdiff bountyfind httpcheck schemaprobe)
 
 for tool in "${RUST_TOOLS[@]}"; do
   echo "==> [$tool] cargo test + release build"

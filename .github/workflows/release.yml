@@ -28,7 +28,7 @@ jobs:
       - name: Build and package CLI binaries
         run: |
           mkdir -p dist staging
-          TOOLS="loglens envlint doccheck benchdiff bountyfind httpcheck"
+          TOOLS="loglens envlint doccheck benchdiff bountyfind httpcheck schemaprobe"
           for tool in $TOOLS; do
             (cd "$tool" && cargo build --release --target "${{ matrix.target }}")
             cp "$tool/target/${{ matrix.target }}/release/$tool" "staging/$tool"

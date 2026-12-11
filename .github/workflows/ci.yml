@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        crate: [loglens, envlint, doccheck, benchdiff, bountyfind, httpcheck]
+        crate: [loglens, envlint, doccheck, benchdiff, bountyfind, httpcheck, schemaprobe]
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
