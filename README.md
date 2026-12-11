@@ -20,7 +20,19 @@ A suite of fast, zero-bloat Rust CLI utilities and an interactive Web Audio sequ
 ./scripts/check_all.sh
 ```
 
-## Install All 6 Rust CLIs
+## Prebuilt Binaries (v0.1.0)
+
+Download ready-to-run tarballs for macOS (`aarch64-apple-darwin`) and Linux (`x86_64-unknown-linux-gnu`) from [GitHub Releases](https://github.com/VanoStrey/dev-toolkit/releases/tag/v0.1.0):
+
+```bash
+# macOS (Apple Silicon)
+curl -fsSL https://github.com/VanoStrey/dev-toolkit/releases/download/v0.1.0/dev-toolkit-v0.1.0-aarch64-apple-darwin.tar.gz | tar -xz -C ~/.local/bin
+
+# Linux (x86_64)
+curl -fsSL https://github.com/VanoStrey/dev-toolkit/releases/download/v0.1.0/dev-toolkit-v0.1.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz -C ~/.local/bin
+```
+
+## Install All 6 Rust CLIs from Source
 
 ```bash
 ./scripts/install.sh            # installs to ~/.local/bin
