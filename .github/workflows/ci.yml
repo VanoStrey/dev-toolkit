@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust-tools:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        crate: [loglens, envlint, doccheck, benchdiff, bountyfind, httpcheck]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: ${{ matrix.crate }}
+      - name: Test ${{ matrix.crate }}
+        working-directory: ${{ matrix.crate }}
+        run: cargo test --locked || cargo test
+      - name: Build release ${{ matrix.crate }}
+        working-directory: ${{ matrix.crate }}
+        run: cargo build --release
+
+  polyrhythm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: polyrhythm/package-lock.json
+      - name: Install, test, and build
+        working-directory: polyrhythm
+        run: |
+          npm ci
+          npm test
+          npm run build
+
+  docs-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Check Markdown links with doccheck
+        working-directory: doccheck
+        run: cargo run -- .. --strict

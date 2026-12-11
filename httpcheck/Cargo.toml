@@ -1,0 +1,9 @@
+[package]
+name = "httpcheck"
+version = "0.1.0"
+edition = "2021"
+description = "Fast HTTP/API health-checker with status, JSON-path, body, and latency SLA assertions for CI"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

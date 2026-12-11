@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/audio/synthengine.ts","./src/components/ringvisualizer.tsx","./src/components/trackcard.tsx","./src/core/euclidean.test.ts","./src/core/euclidean.ts","./src/core/presets.ts","./src/core/types.ts"],"version":"5.9.3"}

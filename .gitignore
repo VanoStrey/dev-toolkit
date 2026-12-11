@@ -1,0 +1,17 @@
+# Build artifacts & dependencies
+target/
+**/target/
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.DS_Store
+
+# Local session dialogue & scratch files
+0*.md
+dialogue.md
+offer*.md
+world.py
+.env
+.env.*
+!.env.example
